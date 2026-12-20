@@ -1,11 +1,15 @@
 # hot100
 
 One clean weekly Billboard Hot 100 table, from 1958-08-02 to the latest week, with one stable
-`song_id` per song. This is the single chart source for:
+`song_id` per song. It is the single chart source for the projects below.
 
-- [pop-lyrics](https://github.com/davidnmora/pop-lyrics): the lyrics corpus (Top 20 songs)
-- [love-song-labels](https://github.com/davidnmora/love-song-labels): love-song labels for the Pudding piece
-- [pop-music-social-network](https://github.com/davidnmora/pop-music-social-network): the collaboration graph
+## Related repos
+
+| Repo | Relation |
+|---|---|
+| [pop-lyrics](https://github.com/davidnmora/pop-lyrics) | **Downstream.** Lyrics for the Top 20 songs. |
+| [love-song-labels](https://github.com/davidnmora/love-song-labels) | **Downstream.** Love-song labels; feeds the Pudding piece [pop-love-songs](https://github.com/the-pudding/pop-love-songs). |
+| [pop-music-social-network](https://github.com/davidnmora/pop-music-social-network) | **Downstream.** The collaboration graph. |
 
 Because every project uses the same weeks and the same `song_id`, their outputs can be joined on `song_id`.
 
