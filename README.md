@@ -1,5 +1,7 @@
 # hot100
 
+> **This repo is archived. The code moved to [davidnmora/foundational-billboard-hits-data](https://github.com/davidnmora/foundational-billboard-hits-data) (private), folder `charts/` (weekly chart, `song_id`, alias map and songs).** Nothing here is updated any more.
+
 One clean weekly Billboard Hot 100 table, from 1958-08-02 to the latest week, with one stable
 `song_id` per song. It is the single chart source for the projects below.
 
